@@ -1,0 +1,6 @@
+numpy
+transforms3d
+matplotlib
+pygame
+PyOpenGL
+pytest

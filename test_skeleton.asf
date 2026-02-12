@@ -1,0 +1,41 @@
+# Minimal 2-bone chain for FK/IK lab tests
+# Root at (0,0,0), Bone1 length 10 along Y, Bone2 length 10 along Y
+:version 1.10
+:name test
+:units
+  mass 1.0
+  length 1.0
+  angle deg
+:root
+  order TX TY TZ RX RY RZ
+  axis XYZ
+  position 0 0 0
+  orientation 0 0 0
+:bonedata
+  begin
+    id 1
+    name bone1
+    direction 0 1 0
+    length 10
+    axis 0 0 0 XYZ
+    dof rx ry rz
+    limits (-180 180)
+           (-180 180)
+           (-180 180)
+  end
+  begin
+    id 2
+    name bone2
+    direction 0 1 0
+    length 10
+    axis 0 0 0 XYZ
+    dof rx ry rz
+    limits (-180 180)
+           (-180 180)
+           (-180 180)
+  end
+:hierarchy
+  begin
+    root bone1
+    bone1 bone2
+  end
